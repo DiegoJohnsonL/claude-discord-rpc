@@ -1,0 +1,37 @@
+{
+  "name": "claude-discord-rpc",
+  "version": "1.0.0",
+  "description": "Customizable Discord Rich Presence for Claude Code",
+  "main": "dist/index.js",
+  "bin": {
+    "claude-discord-rpc": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node18 --outfile=dist/index.js --external:chokidar",
+    "build:standalone": "esbuild src/index.ts --bundle --platform=node --target=node18 --outfile=dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "discord",
+    "rich-presence",
+    "rpc",
+    "claude-code",
+    "plugin"
+  ],
+  "author": "diegojohnson",
+  "license": "MIT",
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "esbuild": "^0.24.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

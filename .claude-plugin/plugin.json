@@ -1,0 +1,42 @@
+{
+  "name": "claude-discord-rpc",
+  "version": "1.0.0",
+  "description": "Customizable Discord Rich Presence for Claude Code - Show your coding session on Discord with project info, model, tokens, and cost",
+  "author": {
+    "name": "diegojohnson",
+    "url": "https://github.com/diegojohnson"
+  },
+  "repository": "https://github.com/diegojohnson/claude-discord-rpc",
+  "license": "MIT",
+  "keywords": [
+    "discord",
+    "rich-presence",
+    "rpc",
+    "status",
+    "customizable"
+  ],
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/start.sh",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/stop.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

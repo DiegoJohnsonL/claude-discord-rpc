@@ -1,0 +1,47 @@
+# Claude Discord RPC Configuration
+# Copy this file to ~/.claude/discord-rpc.yaml to customize
+
+# Discord Application Settings
+discord:
+  # Create your own Discord app at https://discord.com/developers
+  # to use custom branding. Otherwise, uses the default app.
+  clientId: "YOUR_DISCORD_APP_ID"
+
+# Display Settings
+display:
+  showProject: true      # Show project name
+  showBranch: true       # Show git branch
+  showModel: true        # Show Claude model (Opus, Sonnet, Haiku)
+  showTokens: true       # Show token count
+  showCost: true         # Show session cost
+  showElapsedTime: true  # Show elapsed time counter
+
+  # Custom format strings (variables: {project}, {branch}, {model}, {tokens}, {cost})
+  detailsFormat: "Working on {project}"
+  stateFormat: "{model} | {tokens} | {cost}"
+
+# Privacy Settings
+privacy:
+  # Privacy modes:
+  # - "full": Show all information
+  # - "project-only": Show project name, hide tokens/cost
+  # - "stealth": Just show "Using Claude Code"
+  mode: "full"
+
+  # List of project names to hide (will show "Private Project" instead)
+  hideProjectNames:
+    - "secret-work-project"
+    - "client-confidential"
+
+# Clickable Buttons (max 2)
+# Set url to "auto" to auto-detect from git remote
+buttons:
+  - label: "View Repo"
+    url: "auto"
+  - label: "Claude Code"
+    url: "https://claude.com/code"
+
+# Advanced Settings
+advanced:
+  pollInterval: 3000     # How often to check for updates (ms)
+  reconnectDelay: 5000   # Delay before reconnecting to Discord (ms)
