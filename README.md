@@ -17,7 +17,7 @@ Customizable Discord Rich Presence for Claude Code. Show your coding session on 
 
 ```bash
 # Add the marketplace (if not using official)
-claude plugin marketplace add diegojohnson/claude-discord-rpc-marketplace
+claude plugin marketplace add DiegoJohnsonL/claude-discord-rpc-marketplace
 
 # Install the plugin
 claude plugin install claude-discord-rpc@claude-discord-rpc-marketplace
@@ -27,7 +27,7 @@ claude plugin install claude-discord-rpc@claude-discord-rpc-marketplace
 
 ```bash
 # Clone the repository
-git clone https://github.com/diegojohnson/claude-discord-rpc.git
+git clone https://github.com/DiegoJohnsonL/claude-discord-rpc.git
 cd claude-discord-rpc
 
 # Install dependencies

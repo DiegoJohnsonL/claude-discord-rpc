@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "Customizable Discord Rich Presence for Claude Code - Show your coding session on Discord with project info, model, tokens, and cost",
   "author": {
-    "name": "diegojohnson",
-    "url": "https://github.com/diegojohnson"
+    "name": "DiegoJohnsonL",
+    "url": "https://github.com/DiegoJohnsonL"
   },
-  "repository": "https://github.com/diegojohnson/claude-discord-rpc",
+  "repository": "https://github.com/DiegoJohnsonL/claude-discord-rpc",
   "license": "MIT",
   "keywords": [
     "discord",
